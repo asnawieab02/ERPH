@@ -1,0 +1,7 @@
+{
+  "name": "eRPH Bahasa Arab Pro",
+  "description": "Sistem Pengurusan Rekod Pengajaran Harian (eRPH) berkuasa AI untuk guru Bahasa Arab dengan fungsi pengesahan pentadbiran.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
